@@ -2,7 +2,7 @@
  
 # KAVIYA_CODES💗
  
-### *A folder of C++ codes, built with love — for someone who turned a mix-up into a comeback.*
+### *A folder of C++ codes, built with love, for someone who turned a mix-up into a comeback.*
  
 <img src="./assets/tags.svg" alt="C++17 · 23 programs · study notes · made for Kaviya" width="100%"/>
  
@@ -84,10 +84,10 @@ With C++17, **19 of the 23 files** compile as written. Four need a small extra s
 ### To Kaviya
  
 *You started in a different world, landed somewhere unexpected, and made it yours.*
-*This folder was meant to help you learn — now you're the one teaching me.*
+*This folder was meant to help you learn and now you're the one teaching me. 😂*
  
 **Proud of you, always.** 
  
-<sub>Made by <a href="https://github.com/lolsico9t5">lolsico9t5</a></sub>
+<sub>Made by <a href="https://github.com/lolsico9t5">lolsico9t5</a> X <a href="https://github.com/K-aviya-07">K-aviya-07</a></sub>
  
 </div>
