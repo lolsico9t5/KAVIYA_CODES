@@ -84,7 +84,7 @@ With C++17, **19 of the 23 files** compile as written. Four need a small extra s
 ### To Kaviya
  
 *You started in a different world, landed somewhere unexpected, and made it yours.*
-*This folder was meant to help you learn and now you're the one teaching me. 😂*
+*This folder was meant to help you learn but now you're the one teaching me. 😂*
  
 **Proud of you, always.** 
  
