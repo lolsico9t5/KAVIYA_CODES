@@ -88,6 +88,6 @@ With C++17, **19 of the 23 files** compile as written. Four need a small extra s
  
 **Proud of you, always.** 
  
-<sub>Made by <a href="https://github.com/lolsico9t5">lolsico9t5</a> X <a href="https://github.com/K-aviya-07">K-aviya-07</a></sub>
+<sub><a href="https://github.com/lolsico9t5">lolsico9t5</a> X <a href="https://github.com/K-aviya-07">K-aviya-07</a></sub>
  
 </div>
